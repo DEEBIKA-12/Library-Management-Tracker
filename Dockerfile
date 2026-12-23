@@ -11,4 +11,4 @@ COPY . .
 
 EXPOSE 5000 8501
 
-CMD ["python", "backend.py"]
+CMD ["sh", "-c", "python backend.py & python -m streamlit run frontend.py --server.address=0.0.0.0 --server.port=8501"]
